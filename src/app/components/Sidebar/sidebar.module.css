@@ -1,0 +1,146 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 998;
+  transition: opacity 0.3s ease;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -300px;
+  width: 300px;
+  height: 100vh;
+  background-color: white;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  transition: left 0.3s ease;
+  overflow-y: auto;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: #f8f9fa;
+}
+
+.header h2 {
+  margin: 0;
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.closeButton:hover {
+  background-color: #e0e0e0;
+}
+
+.menu {
+  padding: 20px 0;
+}
+
+.indicatorList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.indicatorItem {
+  margin: 0;
+}
+
+.indicatorButton {
+  width: 100%;
+  padding: 16px 20px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.indicatorButton:hover {
+  background-color: #f8f9fa;
+}
+
+.indicatorName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.indicatorDescription {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .sidebar {
+    background-color: #1a1a1a;
+    box-shadow: 2px 0 10px rgba(255, 255, 255, 0.1);
+  }
+  
+  .header {
+    background-color: #2a2a2a;
+    border-bottom-color: #333;
+  }
+  
+  .header h2 {
+    color: #fff;
+  }
+  
+  .closeButton {
+    color: #ccc;
+  }
+  
+  .closeButton:hover {
+    background-color: #333;
+  }
+  
+  .indicatorButton {
+    border-bottom-color: #333;
+  }
+  
+  .indicatorButton:hover {
+    background-color: #2a2a2a;
+  }
+  
+  .indicatorName {
+    color: #fff;
+  }
+  
+  .indicatorDescription {
+    color: #ccc;
+  }
+}

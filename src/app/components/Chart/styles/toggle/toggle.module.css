@@ -1,0 +1,36 @@
+ 
+.buttonToggle  {
+  color: inherit;
+  text-decoration: none;
+  border-radius: 20px;
+  background-color: rgba(15, 15, 15, 0.733);
+  --button-secondary-hover: #383838;
+ --button-primary-hover: #f2f2f2; 
+}
+
+ .buttonToggle a { 
+  min-width: auto;
+    font-size: 14px; 
+    padding: 0 16px;
+    border-color: var(--gray-alpha-200); 
+}
+
+a.buttonToggle:hover {
+    background: var(--button-secondary-hover);
+    border-color: transparent;
+    min-width: 158px;
+  }
+
+ .ctas {
+    flex-direction: column;
+  }
+
+  .ctas a {
+    font-size: 25px;
+    height: 40px;
+    padding: 0 16px;
+  }
+
+    a.secondary {
+    min-width: auto;
+  }
